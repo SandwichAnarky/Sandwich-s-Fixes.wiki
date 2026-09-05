@@ -1,7 +1,11 @@
 Welcome to the Sandwich's Fixes wiki!
 
 Changes:
+
 Loot tables
-Smelting
+
+[[Smelting Changes]]
+
 [[Crafting Changes]]
+
 Progression
